@@ -1,0 +1,65 @@
+CREATE DATABASE IF NOT EXISTS databarang
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE databarang;
+
+CREATE TABLE IF NOT EXISTS admin (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  username VARCHAR(120) NOT NULL,
+  password VARCHAR(200) NOT NULL,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT INTO admin (id, username, password) VALUES
+(1, 'admin', '5f4dcc3b5aa765d61d8327deb882cf99');
+
+-- Username = admin dan password = password
+
+CREATE TABLE IF NOT EXISTS supplier (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  nama VARCHAR(150) NOT NULL,
+  telepon VARCHAR(100) NOT NULL,
+  alamat VARCHAR(200) NOT NULL,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS masuk (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  nama VARCHAR(150) NOT NULL,
+  jenis VARCHAR(100) NOT NULL,
+  suplier VARCHAR(150) NOT NULL,
+  hargaU INT UNSIGNED NOT NULL,
+  hargaJ INT UNSIGNED NOT NULL,
+  JumlahB INT UNSIGNED NOT NULL,
+  PRIMARY KEY (id),
+  INDEX idx_masuk_nama (nama),
+  INDEX idx_masuk_suplier (suplier)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS keluar (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  tanggal DATE NOT NULL,
+  namabarang VARCHAR(150) NOT NULL,
+  hargaU INT UNSIGNED NOT NULL,
+  JumlahB INT UNSIGNED NOT NULL,
+  PRIMARY KEY (id),
+  INDEX idx_keluar_tanggal (tanggal),
+  INDEX idx_keluar_namabarang (namabarang)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS modal (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  jumlah_modal INT UNSIGNED NOT NULL,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS about (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  foto VARCHAR(100) NOT NULL,
+  nama VARCHAR(150) NOT NULL,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT INTO about (id, foto, nama) VALUES
+(1, 'admin.png', 'Warung Koding');
