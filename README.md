@@ -1,5 +1,5 @@
 # Inventory-Barang
-<p><b><i>Source Code Web Application Inventory Barang Di Bangun Menggunakan Php sebagai Backend Dan Admin Sb 2 Sebagai Frontend, Application ini di buat oleh Faiz Nurullah selaku diri saya sendiri,Sengaja saya open source karena hanya sebagai media belajar saja tidak untuk di perjualbelikan oleh pihak mana pun.</i></b><br></p>
+<p><b><i>Source Code Web Application Inventory Barang Di Bangun Menggunakan Php sebagai Backend Dan Admin Sb 2 Sebagai Frontend, Application ini di buat oleh Fabian selaku diri saya sendiri,Sengaja saya open source karena hanya sebagai media belajar saja tidak untuk di perjualbelikan oleh pihak mana pun.</i></b><br></p>
 <b><i>Fitur-Fitur Application:</i></b><br>
 <b><i>-Sistem Login Sebagai Admin</i></b><br>
 <b><i>-Create Data Produk Penjualan</i></b><br>
